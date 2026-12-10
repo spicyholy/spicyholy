@@ -13,7 +13,7 @@ Understanding how systems manage resources.<br>
 Researching how AI runs efficiently on devices and at the edge.
 </p>
 
-<samp>Memory Management · I/O · Parallel &amp; Distributed Systems</samp>
+<samp>Memory Management · I/O · Linux Kernel · Parallel Computing</samp>
 
 <br><br>
 
@@ -35,7 +35,7 @@ Researching how AI runs efficiently on devices and at the edge.
 
 I'm an undergraduate researcher and developer focused on **systems software and efficient AI execution**. My primary interest is **operating systems**, particularly how memory management, I/O, and resource coordination affect AI workloads.
 
-I conduct research on **on-device and edge AI** and explore **parallel and distributed systems** as foundations for efficient execution across devices, edge infrastructure, and servers. I am also interested in **AX architecture design**, connecting AI models, agents, tools, and services into practical workflows.
+I conduct research on **on-device and edge AI**. I am interested in how the **Linux kernel** schedules threads and manages memory when AI models run on resource-constrained devices. I am also interested in **AX architecture design**, connecting AI models, agents, tools, and services into practical workflows.
 
 ## 🎓 Education
 
@@ -82,7 +82,7 @@ Systems Software Engineering · Art & Technology
 > **My systems perspective**  
 > How do memory capacity, I/O bottlenecks, synchronization, and communication costs shape the performance of AI workloads?
 
-I explore these questions through **operating systems and parallel and distributed systems**, with an interest in how computation and data movement are coordinated across execution environments.
+One question I want to explore is how the **Linux kernel** handles memory pressure when several inference threads share a device.
 
 <a id="projects"></a>
 

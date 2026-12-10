@@ -13,7 +13,7 @@ Understanding how systems manage resources.<br>
 Researching how AI runs efficiently on devices and at the edge.
 </p>
 
-<samp>Memory Management · I/O · Linux Kernel · Parallel Computing</samp>
+<samp>Memory Management  · Linux Kernel · On device AI</samp>
 
 <br><br>
 
